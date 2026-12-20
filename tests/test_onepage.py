@@ -7,7 +7,16 @@ from pathlib import Path
 
 import pytest
 
-from hirefactory.onepage import DATA_REL, get_one_pager, load_one_pagers, render_role
+from hirefactory.onepage import (
+    CONTENT_W,
+    DATA_REL,
+    fonts,
+    get_one_pager,
+    has_widow,
+    load_one_pagers,
+    render_role,
+    wrap_balanced,
+)
 
 pytest.importorskip("reportlab")
 pypdf = pytest.importorskip("pypdf")
@@ -48,6 +57,16 @@ def test_missing_headline_is_an_error(tmp_path: Path) -> None:
         load_one_pagers(path)
 
 
+def test_seeded_copy_has_no_widow_lines() -> None:
+    face = fonts()
+    for page in load_one_pagers(DATA).values():
+        blocks = [page.summary, page.skills, *page.proof]
+        blocks += [entry["detail"] for entry in page.record]
+        for block in blocks:
+            indent = 12 if block in page.proof else 0
+            assert not has_widow(wrap_balanced(block, face["sans"], 10.2, CONTENT_W - indent))
+
+
 def test_render_is_exactly_one_page_with_headline(tmp_path: Path) -> None:
     out = render_role(ROOT, "partner-programs", tmp_path / "one.pdf")
     reader = pypdf.PdfReader(str(out))
@@ -57,4 +76,6 @@ def test_render_is_exactly_one_page_with_headline(tmp_path: Path) -> None:
     assert "Partner programs" in text
     assert "Community Hero" in text
     hero_at = text.index("Community Hero")
-    assert text.index("dealer") < hero_at
+    assert text.lower().index("dealer") < hero_at
+    for term in ("travel", "relocation", "hybrid", "Remote or"):
+        assert term not in text

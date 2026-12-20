@@ -23,5 +23,11 @@
   refused at render time. five public one-pagers sit beside their spins. a
   named-employer one-pager bryan asked about is drafted locally only, outside
   this repository, until he approves publishing it.
+- 2026-12-20: resume polish after bryan review: pdfs dropped the art strip for
+  a serif and sans pairing with right-aligned dates, copy rewritten terse with
+  a widow-line guard in the renderer and tests, and travel or relocation terms
+  removed from every resume (negotiation belongs in conversation). two section
+  images with vehicles, one a camper vibe bryan flagged, regenerated through
+  the muse image api; the judge now reads clean on vehicles too.
 - next: bryan reviews the pull request and merges, then the public page gets a
   fresh load check.

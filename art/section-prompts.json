@@ -15,8 +15,8 @@
     "title": "agents",
     "slug": "agents-readme",
     "output": "art/sections/agents-readme.webp",
-    "prompt": "section topic: agents. context: the agentic team is part of the evidence. these pages show how the workshop gets style: clean flat vector spot illustration for a github section header, wide banner composition with calm negative space, warm southern new mexico light, chihuahuan desert plants such as yucca and ocotillo, distant jagged organ mountains near las cruces when a landscape fits. subject drawn from the section topic below, shown as pure scenery and simple physical objects only. no paper, no notebooks, no books, no screens, no signs, no documents, no charts, no writing of any kind. no saguaro cactus, no tall columnar cactus, nothing from arizona, no text, no letters, no numbers, no logos, no medals, no trophies, no statues, no people, no faces, no watermark.",
-    "prompt_sha256": "e908d901a89747c1e3e09200f8e3813bf7cbc96d2dfe27f2b5cc436f303bb2a4",
+    "prompt": "section topic: agents. context: the agentic team is part of the evidence. these pages show how the workshop gets style: clean flat vector spot illustration for a github section header, wide banner composition with calm negative space, warm southern new mexico light, chihuahuan desert plants such as yucca and ocotillo, distant jagged organ mountains near las cruces when a landscape fits. subject drawn from the section topic below, shown as pure scenery and simple physical objects only. no paper, no notebooks, no books, no screens, no signs, no documents, no charts, no writing of any kind, no vehicles, no campers, no trailers, no recreational vehicles. no saguaro cactus, no tall columnar cactus, nothing from arizona, no text, no letters, no numbers, no logos, no medals, no trophies, no statues, no people, no faces, no watermark.",
+    "prompt_sha256": "98b2653ace64c1763fff786344840623981f1d38e2ac09b1f2e56b1a76037013",
     "model": "muse-image-2.0",
     "size": "1536x640",
     "date": "2026-12-20"
@@ -257,8 +257,8 @@
     "title": "bryan chasko \u2014 partner programs",
     "slug": "resume-spins-partner-programs-resume",
     "output": "art/sections/resume-spins-partner-programs-resume.webp",
-    "prompt": "section topic: bryan chasko \u2014 partner programs. context: bryan chasko builds partner programs around demos, dealer networks, and joint style: clean flat vector spot illustration for a github section header, wide banner composition with calm negative space, warm southern new mexico light, chihuahuan desert plants such as yucca and ocotillo, distant jagged organ mountains near las cruces when a landscape fits. subject drawn from the section topic below, shown as pure scenery and simple physical objects only. no paper, no notebooks, no books, no screens, no signs, no documents, no charts, no writing of any kind. no saguaro cactus, no tall columnar cactus, nothing from arizona, no text, no letters, no numbers, no logos, no medals, no trophies, no statues, no people, no faces, no watermark.",
-    "prompt_sha256": "68f89b00350db861b97af0379bef7a5a68ae5aaff901cd59f0199fd0faa830b1",
+    "prompt": "section topic: bryan chasko \u2014 partner programs. context: bryan chasko builds partner programs around demos, dealer networks, and joint style: clean flat vector spot illustration for a github section header, wide banner composition with calm negative space, warm southern new mexico light, chihuahuan desert plants such as yucca and ocotillo, distant jagged organ mountains near las cruces when a landscape fits. subject drawn from the section topic below, shown as pure scenery and simple physical objects only. no paper, no notebooks, no books, no screens, no signs, no documents, no charts, no writing of any kind, no vehicles, no campers, no trailers, no recreational vehicles. no saguaro cactus, no tall columnar cactus, nothing from arizona, no text, no letters, no numbers, no logos, no medals, no trophies, no statues, no people, no faces, no watermark.",
+    "prompt_sha256": "9848aca92154180189c836a12e2b851d0e389ecc61f31309e0b8fbda28c50f40",
     "model": "muse-image-2.0",
     "size": "1536x640",
     "date": "2026-12-20"

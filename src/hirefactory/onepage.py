@@ -1,9 +1,14 @@
 """one-page resume renderer: data in, exactly one pdf page out.
 
-failure modes: unknown role, empty fields, missing art, or content that would
-spill past one page all raise ValueError before a file is written. the layout
-draws on a single canvas page and checks the cursor after every block, so an
-overlong spin fails loudly instead of silently becoming two pages.
+typography leads; no scenery rides a resume. line wrapping rebalances so a
+paragraph does not end on a two-word widow line when a narrower measure fixes
+it. negotiation-stage detail (travel, relocation, work terms) never prints:
+an availability field in data is accepted for compatibility and ignored here.
+
+failure modes: unknown role, empty fields, or content that would spill past
+one page all raise ValueError before a file is written. the layout draws on a
+single canvas page and checks the cursor after every block, so an overlong
+spin fails loudly instead of silently becoming two pages.
 """
 
 from __future__ import annotations
@@ -28,8 +33,8 @@ class OnePage:
     record: tuple[dict[str, str], ...]
     skills: str
     recognition: str
-    availability: str
-    art: str
+    availability: str = ""
+    art: str = ""
 
 
 def _require_text(obj: dict, field: str, role: str) -> str:
@@ -73,7 +78,7 @@ def load_one_pagers(data_path: Path) -> dict[str, OnePage]:
             record=tuple(record),
             skills=_require_text(obj, "skills", role),
             recognition=_require_text(obj, "recognition", role),
-            availability=_require_text(obj, "availability", role),
+            availability=str(obj.get("availability", "")).strip(),
             art=art,
         )
     return parsed
@@ -106,22 +111,68 @@ def _wrap(text: str, font: str, size: float, width: float) -> list[str]:
     return lines
 
 
-def _header_image_bytes(art_path: Path) -> io.BytesIO:
-    from PIL import Image
+def wrap_balanced(text: str, font: str, size: float, width: float) -> list[str]:
+    """wrap text, narrowing the measure until the last line carries weight.
 
-    if not art_path.exists() or art_path.stat().st_size == 0:
-        raise ValueError(f"one-page art missing or empty: {art_path}")
-    image = Image.open(art_path).convert("RGB")
-    target_ratio = CONTENT_W / 72.0
-    width, height = image.size
-    crop_h = int(width / target_ratio)
-    top = max(0, (height - crop_h) // 2)
-    image = image.crop((0, top, width, top + crop_h))
-    image = image.resize((1200, max(1, int(1200 / target_ratio))))
-    buffer = io.BytesIO()
-    image.save(buffer, format="JPEG", quality=80)
-    buffer.seek(0)
-    return buffer
+    a last line with one or two words wastes the reader's eye return. try the
+    full width first, then narrower measures that pull words down evenly.
+    """
+    from reportlab.pdfbase import pdfmetrics
+
+    best: list[str] = []
+    for scale in (1.0, 0.97, 0.94, 0.91, 0.88, 0.85):
+        lines = _wrap(text, font, size, width * scale)
+        best = lines
+        if len(lines) <= 1:
+            return lines
+        last = lines[-1]
+        last_w = pdfmetrics.stringWidth(last, font, size)
+        if len(last.split()) >= 3 and last_w >= 0.28 * width:
+            return lines
+    return best
+
+
+def has_widow(lines: list[str]) -> bool:
+    """true when a wrapped block ends on one or two stray words."""
+    return len(lines) > 1 and len(lines[-1].split()) <= 2
+
+
+_FONT_FILES = {
+    "serif-bold": "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
+    "sans": "/usr/share/fonts/truetype/lato/Lato-Regular.ttf",
+    "sans-bold": "/usr/share/fonts/truetype/lato/Lato-Bold.ttf",
+    "sans-italic": "/usr/share/fonts/truetype/lato/Lato-Italic.ttf",
+}
+_fonts_ready = False
+
+
+def fonts() -> dict[str, str]:
+    """register lato and liberation serif when present; else helvetica names."""
+    global _fonts_ready
+    names = {
+        "serif-bold": "Helvetica-Bold",
+        "sans": "Helvetica",
+        "sans-bold": "Helvetica-Bold",
+        "sans-italic": "Helvetica-Oblique",
+    }
+    if _fonts_ready:
+        return {
+            "serif-bold": "HireSerif-Bold",
+            "sans": "HireSans",
+            "sans-bold": "HireSans-Bold",
+            "sans-italic": "HireSans-Italic",
+        }
+    if not all(Path(path).exists() for path in _FONT_FILES.values()):
+        return names
+    from reportlab.pdfbase import pdfmetrics
+    from reportlab.pdfbase.ttfonts import TTFont
+
+    pdfmetrics.registerFont(TTFont("HireSerif-Bold", _FONT_FILES["serif-bold"]))
+    pdfmetrics.registerFont(TTFont("HireSans", _FONT_FILES["sans"]))
+    pdfmetrics.registerFont(TTFont("HireSans-Bold", _FONT_FILES["sans-bold"]))
+    pdfmetrics.registerFont(TTFont("HireSans-Italic", _FONT_FILES["sans-italic"]))
+    _fonts_ready = True
+    return fonts()
 
 
 def render_one_pager(
@@ -130,11 +181,11 @@ def render_one_pager(
     """render one role to a single-page pdf; raise ValueError on overflow."""
     try:
         from reportlab.lib.colors import HexColor
-        from reportlab.lib.utils import ImageReader
         from reportlab.pdfgen import canvas
     except ImportError as exc:
         raise ValueError("reportlab is required: install the pdf extra") from exc
 
+    face = fonts()
     ink = HexColor("#16202a")
     accent = HexColor("#0f5f6b")
     muted = HexColor("#5a6a72")
@@ -145,18 +196,9 @@ def render_one_pager(
     pdf.setTitle(f"{name} - {page.headline}")
     y = PAGE_H - MARGIN
 
-    art_path = root / page.art
-    image_data = _header_image_bytes(art_path)
-    pdf.drawImage(
-        ImageReader(image_data),
-        MARGIN,
-        y - 72,
-        width=CONTENT_W,
-        height=72,
-        preserveAspectRatio=False,
-        mask=None,
-    )
-    y -= 72 + 16
+    pdf.setFillColor(accent)
+    pdf.rect(MARGIN, y - 3, CONTENT_W, 3, stroke=0, fill=1)
+    y -= 20
 
     def need(height: float) -> None:
         if y - height < MARGIN:
@@ -164,7 +206,7 @@ def render_one_pager(
 
     def draw(text: str, font: str, size: float, leading: float, color, indent: float = 0.0) -> None:
         nonlocal y
-        for wrapped in _wrap(text, font, size, CONTENT_W - indent):
+        for wrapped in wrap_balanced(text, font, size, CONTENT_W - indent):
             need(leading)
             pdf.setFont(font, size)
             pdf.setFillColor(color)
@@ -176,47 +218,48 @@ def render_one_pager(
         y -= points
 
     def heading(text: str) -> None:
-        gap(12)
-        draw(text, "Helvetica-Bold", 10, 14, accent)
+        gap(14)
+        draw(text, face["sans-bold"], 10, 14, accent)
         gap(3)
         pdf.setStrokeColor(line_color)
         pdf.setLineWidth(0.6)
         pdf.line(MARGIN, y, MARGIN + CONTENT_W, y)
         gap(8)
 
-    draw(name, "Helvetica-Bold", 26, 30, ink)
-    draw(page.headline, "Helvetica-Bold", 13, 17, accent)
-    draw("  |  ".join(links), "Helvetica", 8, 11, muted)
+    draw(name, face["serif-bold"], 27, 31, ink)
+    draw(page.headline, face["sans-bold"], 12.5, 16, accent)
+    gap(2)
+    draw("  |  ".join(links), face["sans"], 8, 11, muted)
     heading("Summary")
-    draw(page.summary, "Helvetica", 10.5, 15.5, ink)
+    draw(page.summary, face["sans"], 10.5, 15.5, ink)
     heading("Selected proof")
     for item in page.proof:
-        lines = _wrap(item, "Helvetica", 10.2, CONTENT_W - 12)
+        lines = wrap_balanced(item, face["sans"], 10.2, CONTENT_W - 12)
         for idx, wrapped in enumerate(lines):
             need(14.8)
-            pdf.setFont("Helvetica", 10.2)
+            pdf.setFont(face["sans"], 10.2)
             pdf.setFillColor(ink)
             if idx == 0:
                 pdf.drawString(MARGIN, y - 10.2, "-")
             pdf.drawString(MARGIN + 12, y - 10.2, wrapped)
             y -= 14.8
-        gap(3)
+        gap(4)
     heading("Record")
     for entry in page.record:
-        draw(
-            f"{entry['title']} - {entry['org']}  ({entry['dates']})",
-            "Helvetica-Bold",
-            10.2,
-            14.8,
-            ink,
-        )
-        draw(entry["detail"], "Helvetica", 10.2, 14.8, ink, indent=12)
-        gap(3)
+        need(14.8)
+        pdf.setFont(face["sans-bold"], 10.2)
+        pdf.setFillColor(ink)
+        pdf.drawString(MARGIN, y - 10.2, f"{entry['title']} - {entry['org']}")
+        pdf.setFont(face["sans"], 8.6)
+        pdf.setFillColor(muted)
+        pdf.drawRightString(MARGIN + CONTENT_W, y - 10.2, entry["dates"])
+        y -= 14.8
+        draw(entry["detail"], face["sans"], 10.2, 14.8, ink, indent=12)
+        gap(4)
     heading("Skills and programs")
-    draw(page.skills, "Helvetica", 10.2, 14.8, ink)
-    gap(12)
-    draw(page.recognition, "Helvetica-Oblique", 8.6, 12, muted)
-    draw(page.availability, "Helvetica", 8.6, 12, muted)
+    draw(page.skills, face["sans"], 10.2, 14.8, ink)
+    gap(14)
+    draw(page.recognition, face["sans-italic"], 8.6, 12, muted)
     pdf.showPage()
     pdf.save()
     out_path.parent.mkdir(parents=True, exist_ok=True)

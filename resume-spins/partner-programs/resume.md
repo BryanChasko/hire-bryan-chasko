@@ -26,6 +26,3 @@ Services (AWS) Community Hero since 2018 [src-builder-profile].
 - https://clouddelnorte.org
 - https://bryanchasko.com
 - https://www.linkedin.com/in/bryanchasko
-
-open to hybrid and remote work, company-funded relocation after an initial
-remote start, travel up to 30 percent [src-work-preferences].

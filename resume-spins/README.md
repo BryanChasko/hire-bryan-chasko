@@ -15,9 +15,12 @@ the spin changes in the same commit, so the two never drift.
 ## one-page factory
 
 each folder also carries a one-page pdf rendered from
-[one-page.json](one-page.json) by the package, with the section art as its
-header strip. the renderer refuses content that spills past one page, so a spin
-stays one page by construction. rebuild every one-pager with
+[one-page.json](one-page.json) by the package. typography leads the pdf: a
+serif name, sans body, dates right-aligned, no scenery on a resume. wrapping
+rebalances so no block ends on a two-word line. negotiation-stage detail such
+as travel, relocation, or work terms never prints on a resume; it belongs in
+conversation. the renderer refuses content that spills past one page, so a
+spin stays one page by construction. rebuild every one-pager with
 `hirefactory one-pages`, or one at a time with
 `hirefactory one-page <role> -o <file>`. the pdf extra carries the drawing
 tools: `pip install "hire-bryan-chasko-factory[pdf]"` from a checkout.

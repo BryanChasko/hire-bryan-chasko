@@ -25,6 +25,3 @@ Services (AWS) Community Hero since 2018 [src-builder-profile].
 - https://builder.aws.com/community/@bryanchasko
 - https://bryanchasko.com
 - https://github.com/BryanChasko
-
-open to hybrid and remote work, company-funded relocation after an initial
-remote start, travel up to 30 percent [src-work-preferences].
