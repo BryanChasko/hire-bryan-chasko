@@ -1,0 +1,2 @@
+workflow,seed,output,sha256,source_sha256,date
+art/workflows/workshop-banner.json,,art/output/workshop-banner.webp,d7ade6cfd507d6c2a6d4822d02fc45ae15427785c7c2f6d2f6d3639ad38ed5e3,ba4d618f56e0f78311de1f92c1b7de218e8679264752e0c385597fae486be461,2026-12-20

@@ -1,0 +1,16 @@
+{
+  "name": "workshop banner",
+  "lane": "image service, gentle supporting art",
+  "prompt": "Calm minimalist wide banner illustration for a personal workshop website about community tech meetups and cloud learning. Soft morning light over small desert mountains in southern New Mexico, a simple open notebook and coffee cup on a wooden desk in foreground, gentle blue sky with thin clouds, warm muted colors, flat illustration style, no text, no letters, no people faces, clean and quiet mood.",
+  "seed": null,
+  "seed_note": "the image service lane exposes no seed; reproducibility rests on this archived prompt plus the source file hash in the output log",
+  "source_tool": "meta image api via muse image_generation",
+  "export": {
+    "script": "scripts/export_webp.py",
+    "format": "webp",
+    "quality": 82,
+    "metadata": "stripped by the export script"
+  },
+  "output": "art/output/workshop-banner.webp",
+  "date": "2026-12-20"
+}
