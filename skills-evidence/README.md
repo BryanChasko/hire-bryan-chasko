@@ -1,5 +1,7 @@
 # skills evidence
 
+![skills evidence header illustration](../art/sections/skills-evidence-readme.webp)
+
 one page per skill cluster. each claim carries a full web address and a ledger id
 from the source ledger, so a reader can open the source in one step. a claim with
 no ledger row stays in the gaps page until its source lands.

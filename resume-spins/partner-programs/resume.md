@@ -1,9 +1,12 @@
 # bryan chasko — partner programs
 
-Amazon Web Services (AWS) Community Hero since 2018 [src-builder-profile].
-Cloud Del Norte leader since March 2021, 60 or more meetups
+![bryan chasko — partner programs header illustration](../../art/sections/resume-spins-partner-programs-resume.webp)
+
+bryan chasko builds partner programs around demos, dealer networks, and joint
+events. Cloud Del Norte leader since March 2021, 60 or more meetups
 [src-meetup-count]. Builder Center author, 17 articles
-[src-builder-article-count].
+[src-builder-article-count]. recognition behind that work includes Amazon Web
+Services (AWS) Community Hero since 2018 [src-builder-profile].
 
 ## program record
 

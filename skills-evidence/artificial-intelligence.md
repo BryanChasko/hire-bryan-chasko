@@ -1,5 +1,7 @@
 # artificial intelligence
 
+![artificial intelligence header illustration](../art/sections/skills-evidence-artificial-intelligence.webp)
+
 the public record here is young and practical: agentic tooling used in the open,
 with notes on what worked. claims stay close to pages a reader can open.
 

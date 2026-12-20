@@ -1,9 +1,11 @@
 # bryan chasko — channel partnerships
 
+![bryan chasko — channel partnerships header illustration](../../art/sections/resume-spins-channel-partnerships-resume.webp)
+
+bryan chasko turns technical demos into partnerships. Cloud Del Norte organizer
+since March 2021, 60 or more meetups [src-meetup-count]. Builder Center author,
+17 articles [src-builder-article-count]. recognition behind that work includes
 Amazon Web Services (AWS) Community Hero since 2018 [src-builder-profile].
-Cloud Del Norte organizer since March 2021, 60 or more meetups
-[src-meetup-count]. Builder Center author, 17 articles
-[src-builder-article-count].
 
 ## partner record
 

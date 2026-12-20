@@ -1,5 +1,7 @@
 # joint event kit
 
+![joint event kit header illustration](../art/sections/playbooks-joint-event-kit.webp)
+
 ## purpose
 
 a reusable kit for a joint meetup, workshop, or partner talk: agenda shape,

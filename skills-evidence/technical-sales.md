@@ -1,5 +1,7 @@
 # technical sales
 
+![technical sales header illustration](../art/sections/skills-evidence-technical-sales.webp)
+
 technical sales here blends a technical demo, a clear story, and follow-through
 with partners and buyers. the public skill listing names Technical Sales and
 Sales Engineering among the top skills [src-top-skills] —

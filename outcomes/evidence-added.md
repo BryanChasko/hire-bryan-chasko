@@ -1,5 +1,7 @@
 # evidence added
 
+![evidence added header illustration](../art/sections/outcomes-evidence-added.webp)
+
 a running log of ledger rows and public artifacts added, newest first. each
 entry names the row id so a reader can find it in the ledger.
 
@@ -16,4 +18,5 @@ entry names the row id so a reader can find it in the ledger.
 - [src-fractional-cto] fractional CTO row, bryan-provided
 - [src-top-skills] top skills row, bryan-provided pending a manual linkedin check
 - [src-work-preferences] work preferences row, bryan-provided
-- workshop banner art logged in the art lane output log
+- section header art logged in art/section-log.csv, prompts in
+  art/section-prompts.json

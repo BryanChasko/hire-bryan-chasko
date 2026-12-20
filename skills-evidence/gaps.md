@@ -1,5 +1,7 @@
 # gaps
 
+![gaps header illustration](../art/sections/skills-evidence-gaps.webp)
+
 a gap names missing evidence and the artifact planned to close it. nothing on
 the public pages outruns the ledger, so each gap below also marks a claim that
 stays in bryan-provided status until its artifact lands.

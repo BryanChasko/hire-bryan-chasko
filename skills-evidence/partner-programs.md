@@ -1,5 +1,7 @@
 # partner programs
 
+![partner programs header illustration](../art/sections/skills-evidence-partner-programs.webp)
+
 partner work in this record means building the network a product sells through,
 then giving that network demos and events that turn interest into signed partners.
 

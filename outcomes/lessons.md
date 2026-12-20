@@ -1,5 +1,7 @@
 # lessons
 
+![lessons header illustration](../art/sections/outcomes-lessons.webp)
+
 short dated lessons from running the factory. newest first.
 
 ## 2026-12-20 — ledger first

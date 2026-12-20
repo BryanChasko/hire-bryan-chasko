@@ -1,5 +1,7 @@
 # pipeline ledger template
 
+![pipeline ledger template header illustration](../art/sections/playbooks-pipeline-ledger-template.webp)
+
 ## purpose
 
 one small table both partner teams can update without a heavy customer

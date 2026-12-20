@@ -1,5 +1,7 @@
 # team charters
 
+![team charters header illustration](../art/sections/agents-charters.webp)
+
 each role states what it owns, what it may publish, and what stops it. the
 package checks enforce the tone and ledger rules on every public page, so a
 role can move fast inside those lines.

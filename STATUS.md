@@ -8,5 +8,15 @@
 - 2026-12-20: test index upload waits on a token for the package account.
   build and metadata check run locally; the upload step is recorded here rather
   than claimed.
+- 2026-12-20: brand order set by bryan: merits lead, recognition follows as a
+  secondary line. front page, evidence pages, and spins reordered to match, and
+  the repository description now leads with demos into partnerships.
+- 2026-12-20: deleted the first workshop banner set (source jpg, webp,
+  workflow json, output log) after bryan flagged its saguaro scenery as arizona,
+  not southern new mexico. section header art replaced it.
+- 2026-12-20: 37 section header images generated through the muse image api
+  (`muse-image-2.0`) by scripts/generate_section_art.py, logged in
+  art/section-log.csv with prompts in art/section-prompts.json. geography rule:
+  organ mountains and chihuahuan desert, no saguaro.
 - next: bryan reviews the pull request and merges, then the public page gets a
   fresh load check.

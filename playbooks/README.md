@@ -1,5 +1,7 @@
 # playbooks
 
+![playbooks header illustration](../art/sections/playbooks-readme.webp)
+
 stubs today, working shapes next. each stub states its purpose and outline, and
 gains detail only from cleaned examples with ledger rows. nothing here names a
 specific employer or partner until bryan approves publishing it.

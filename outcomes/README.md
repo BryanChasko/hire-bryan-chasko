@@ -1,5 +1,7 @@
 # outcomes
 
+![outcomes header illustration](../art/sections/outcomes-readme.webp)
+
 workshop notes on what the factory produced and learned over time. this public
 area holds structure, templates, and cleaned examples only. live application
 tracking with outcomes stays in a private companion later; nothing here names an

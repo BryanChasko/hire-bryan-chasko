@@ -1,5 +1,7 @@
 # spin rationale — channel partnerships
 
+![spin rationale — channel partnerships header illustration](../../art/sections/resume-spins-channel-partnerships-rationale.webp)
+
 this spin leads with the dealer network record because channel hiring managers
 read for partner growth first. community proof comes next, since partner
 ecosystems run on local trust and Cloud Del Norte shows that trust built in

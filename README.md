@@ -1,22 +1,23 @@
 # hire bryan chasko
 
-![quiet desk with a notebook overlooking desert mountains](art/output/workshop-banner.webp)
+![hire bryan chasko header illustration](art/sections/readme.webp)
 
-bryan chasko builds in public with a small agentic team that learns alongside him.
-this repository is the workshop behind that work: skills evidence, resume spins, a
-source ledger, and playbooks. it exists so a hiring manager can find proof first
-and claims second.
+bryan chasko turns technical demos into partnerships. he builds in public with a
+small agentic team that learns alongside him, and this repository is the workshop
+behind that work: skills evidence, resume spins, a source ledger, and playbooks.
+it exists so a hiring manager can find proof first and claims second.
 
-bryan is an Amazon Web Services (AWS) Community Hero since 2018
-[src-builder-profile], the organizer behind the Cloud Del Norte user group in
-southern New Mexico [src-cloud-del-norte], a Builder Center author with 17
-articles [src-builder-article-count], and a technical instructor who has led 60
-or more meetups since March 2021 [src-meetup-count]. since July 2020 he has worked
-as a Free Agent fractional Chief Technology Officer (CTO) [src-fractional-cto].
-before that he served as CTO at Electronic Caregiver from May 2005 to April 2020,
-where the company earned Inc. 1000 recognition and the team grew dealer networks
-and phone sales staff through demos that turned prospects into partners
-[src-electronic-caregiver].
+the record stands on the work. since July 2020 bryan has worked as a Free Agent
+fractional Chief Technology Officer (CTO) [src-fractional-cto]. before that he
+served as CTO at Electronic Caregiver from May 2005 to April 2020, where the
+company earned Inc. 1000 recognition and the team grew dealer networks and phone
+sales staff through demos that turned prospects into partners
+[src-electronic-caregiver]. he also organizes the Cloud Del Norte user group in
+southern New Mexico [src-cloud-del-norte], teaches as a technical instructor who
+has led 60 or more meetups since March 2021 [src-meetup-count], and writes as a
+Builder Center author with 17 articles [src-builder-article-count]. recognition
+sits behind that work, not in front of it: he has been an Amazon Web Services
+(AWS) Community Hero since 2018 [src-builder-profile].
 
 the strongest role families here are channel partnerships, technical sales, sales
 engineering, partner programs, and community leadership. the top skills on the

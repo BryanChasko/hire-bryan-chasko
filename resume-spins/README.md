@@ -1,5 +1,7 @@
 # resume spins
 
+![resume spins header illustration](../art/sections/resume-spins-readme.webp)
+
 a spin is one tailored resume source for one role family. the method stays
 simple: start from the evidence pages, keep only claims with ledger rows, order
 the strongest proof for that family first, and give the spin rationale its own

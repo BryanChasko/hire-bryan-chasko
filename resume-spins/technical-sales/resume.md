@@ -1,9 +1,11 @@
 # bryan chasko — technical sales
 
+![bryan chasko — technical sales header illustration](../../art/sections/resume-spins-technical-sales-resume.webp)
+
 top public skills: Technical Sales, Sales Engineering, Recruiting
-[src-top-skills]. Amazon Web Services (AWS) Community Hero since 2018
-[src-builder-profile]. Builder Center author, 17 articles
-[src-builder-article-count].
+[src-top-skills]. Builder Center author, 17 articles
+[src-builder-article-count]. recognition behind that work includes Amazon Web
+Services (AWS) Community Hero since 2018 [src-builder-profile].
 
 ## sales record
 

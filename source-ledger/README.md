@@ -1,5 +1,7 @@
 # source ledger
 
+![source ledger header illustration](../art/sections/source-ledger-readme.webp)
+
 the ledger is the one place where a claim gets its source. every count and every
 dated claim on the front page and in the evidence pages points back to a row here.
 

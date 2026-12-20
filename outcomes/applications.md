@@ -1,5 +1,7 @@
 # applications
 
+![applications header illustration](../art/sections/outcomes-applications.webp)
+
 structure only in this public repository. live tracking stays in a private
 companion later, so the examples here use cleaned labels and no employer names.
 

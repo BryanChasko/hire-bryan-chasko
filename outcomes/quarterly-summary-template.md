@@ -1,5 +1,7 @@
 # quarterly summary template
 
+![quarterly summary template header illustration](../art/sections/outcomes-quarterly-summary-template.webp)
+
 copy this shape for each quarter. keep names of employers and private detail
 out of the public copy.
 

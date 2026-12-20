@@ -1,5 +1,7 @@
 # demo library index
 
+![demo library index header illustration](../art/sections/playbooks-demo-library-index.webp)
+
 ## purpose
 
 an index of demos that turn prospects into partners, each entry pointing at the

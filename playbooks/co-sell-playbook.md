@@ -1,5 +1,7 @@
 # co-sell playbook
 
+![co-sell playbook header illustration](../art/sections/playbooks-co-sell-playbook.webp)
+
 ## purpose
 
 a shared motion for two teams selling together: find the overlap, run joint

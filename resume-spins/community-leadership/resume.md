@@ -1,9 +1,12 @@
 # bryan chasko — community leadership
 
-Amazon Web Services (AWS) Community Hero since 2018 [src-builder-profile].
+![bryan chasko — community leadership header illustration](../../art/sections/resume-spins-community-leadership-resume.webp)
+
 Cloud Del Norte organizer since March 2021, 60 or more meetups
 [src-meetup-count]. Builder Center author, 17 articles
-[src-builder-article-count]. technical instructor.
+[src-builder-article-count]. technical instructor. recognition behind that work
+includes Amazon Web Services (AWS) Community Hero since 2018
+[src-builder-profile].
 
 ## community record
 

@@ -1,5 +1,7 @@
 # customer relationship management case study
 
+![customer relationship management case study header illustration](../art/sections/playbooks-crm-case-study.webp)
+
 ## purpose
 
 a short case note on keeping partner relationships in one trusted system:

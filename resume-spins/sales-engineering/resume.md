@@ -1,8 +1,11 @@
 # bryan chasko — sales engineering
 
-Sales Engineering sits in the top public skills [src-top-skills]. Amazon Web
-Services (AWS) Community Hero since 2018 [src-builder-profile]. Builder Center
-author, 17 articles [src-builder-article-count].
+![bryan chasko — sales engineering header illustration](../../art/sections/resume-spins-sales-engineering-resume.webp)
+
+Sales Engineering sits in the top public skills [src-top-skills]. Builder
+Center author, 17 articles [src-builder-article-count]. recognition behind
+that work includes Amazon Web Services (AWS) Community Hero since 2018
+[src-builder-profile].
 
 ## demo and solution record
 

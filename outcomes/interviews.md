@@ -1,5 +1,7 @@
 # interviews
 
+![interviews header illustration](../art/sections/outcomes-interviews.webp)
+
 structure only in this public repository. private detail stays in the private
 companion. a public entry lands only after bryan approves publishing it.
 

@@ -1,25 +1,26 @@
 # art lane
 
-art here follows the house workflow rules: the workflow lives in this
-repository as json, the seed or prompt sits beside the output, and the export
-strips metadata at a fixed quality so bytes repeat for the same inputs.
+![art lane header illustration](sections/art-readme.webp)
 
-two lanes feed this folder. repeatable art runs from fixed-seed workflow json
-files in the workflows folder; edit the file, never a live graph. gentle
-supporting art may come from the image service with its prompt archived beside
-the output, used sparingly where a workflow or a photo would be heavier than
-the job needs. gentle pieces never carry lettering, prices, or claims.
+every section page carries one header image, generated through the muse image
+api (`muse-image-2.0`) by `scripts/generate_section_art.py`. the script runs
+dry by default, never overwrites an output unless told to, and keeps the api
+key in memory only. prompts sit beside the outputs so a picture can be traced:
+the full prompt plan is [section-prompts.json](section-prompts.json) and
+[section-log.csv](section-log.csv) carries page, title, prompt hash, output
+path, output hash, model, and date for each finished image.
+
+geography is part of the prompt rule: southern new mexico and the chihuahuan
+desert, organ mountains near las cruces, yucca and ocotillo. saguaro cactus and
+arizona scenery stay out. pieces never carry lettering, prices, claims, medals,
+or trophies.
 
 ## outputs
 
-- banner: [output/workshop-banner.webp](output/workshop-banner.webp), from
-  [workflows/workshop-banner.json](workflows/workshop-banner.json)
+- section headers: [sections](sections), one webp per markdown section page
 
-## log
+## run
 
-workflow,seed,output,sha256,source_sha256,date is the shape of
-[output-log.csv](output-log.csv). each row names the workflow file, the seed
-value from that file, the output path, and the sha256 of the output bytes. a
-reader rebuilds an image by running the workflow, then the export script:
-
-`python3 scripts/export_webp.py <source> art/output/<name>.webp`
+- dry run (plan only): `python3 scripts/generate_section_art.py`
+- live run: `python3 scripts/generate_section_art.py --live`
+- a stopped live run resumes by skipping finished sections.
