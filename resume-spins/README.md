@@ -12,7 +12,17 @@ the hirefactory package prints any spin on request and runs the same tone and
 ledger checks on spins as on every other public page. when a source row changes,
 the spin changes in the same commit, so the two never drift.
 
-spin folders:
+## one-page factory
+
+each folder also carries a one-page pdf rendered from
+[one-page.json](one-page.json) by the package, with the section art as its
+header strip. the renderer refuses content that spills past one page, so a spin
+stays one page by construction. rebuild every one-pager with
+`hirefactory one-pages`, or one at a time with
+`hirefactory one-page <role> -o <file>`. the pdf extra carries the drawing
+tools: `pip install "hire-bryan-chasko-factory[pdf]"` from a checkout.
+
+spin folders, each with resume, rationale, and one-page pdf:
 
 - channel partnerships: [channel-partnerships](channel-partnerships)
 - technical sales: [technical-sales](technical-sales)

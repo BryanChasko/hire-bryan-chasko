@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "hire-bryan-chasko-factory"
 version = "0.1.0"
-description = "checks and spin printer for the hire bryan chasko workshop repository"
+description = "checks, spin printer, and one-page resume renderer for the hire bryan chasko workshop"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -13,8 +13,9 @@ authors = [{ name = "Bryan Chasko" }]
 dependencies = []
 
 [project.optional-dependencies]
-dev = ["pytest", "build", "twine"]
+dev = ["pytest", "build", "twine", "reportlab", "pypdf"]
 art = ["Pillow"]
+pdf = ["Pillow", "reportlab"]
 
 [project.scripts]
 hirefactory = "hirefactory.cli:main"

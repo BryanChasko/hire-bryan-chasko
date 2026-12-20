@@ -18,5 +18,10 @@
   (`muse-image-2.0`) by scripts/generate_section_art.py, logged in
   art/section-log.csv with prompts in art/section-prompts.json. geography rule:
   organ mountains and chihuahuan desert, no saguaro.
+- 2026-12-20: one-page factory landed: hirefactory renders each role family to
+  a verified single-page pdf from resume-spins/one-page.json, with overflow
+  refused at render time. five public one-pagers sit beside their spins. a
+  named-employer one-pager bryan asked about is drafted locally only, outside
+  this repository, until he approves publishing it.
 - next: bryan reviews the pull request and merges, then the public page gets a
   fresh load check.
